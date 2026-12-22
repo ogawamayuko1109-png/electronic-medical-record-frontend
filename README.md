@@ -3,9 +3,15 @@
 病棟での記録・確認にかかる手間を減らすこと、多重業務の中で確認不足・把握不足による人的エラーを減らすことを目指した電子カルテのフロントエンドです。  
 特定患者のカルテ画面を中心に、観察セットの登録・編集やバイタル・観察記録の入力・表示を行います。
 
+## デモ・稼働確認
+- Frontend（Overview）: https://electronic-medical-record-frontend.vercel.app/overview
+- Backend Health Check: https://electronic-medical-record-backend.onrender.com/api/patients/health
+  ※ Render無料枠のため、初回アクセス時にスリープ復帰で30秒〜1分ほどかかる場合があります。
+
 ## 使用技術
 - Next.js / React / TypeScript
 - CSS
+- Vercel（デプロイ）
 
 ## 主な画面・機能
 - 患者カルテ画面（`app/patients/[id]/page.tsx`）
@@ -22,10 +28,6 @@
 npm install
 npm run dev
 ```
-
-3. ブラウザで http://localhost:3000 にアクセスします。
-  ※バックエンドと連携して動かす場合は、別途バックエンド側（Spring Boot）も起動してください
-  （接続先は .env.local の NEXT_PUBLIC_API_BASE_URL で指定しています）。
 
 ## バックエンドリポジトリ
 - Backend: [https://github.com/ogawamayuko1109-png/electronic-medical-record-backend](https://github.com/ogawamayuko1109-png/electronic-medical-record-backend)
