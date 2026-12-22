@@ -4,7 +4,7 @@
 特定患者のカルテ画面を中心に、観察セットの登録・編集やバイタル・観察記録の入力・表示を行います。
 
 ## デモ・稼働確認
-- Frontend（Overview）: https://electronic-medical-record-frontend.vercel.app/overview
+- Frontend（Overview）: https://electronic-medical-record-frontend.vercel.app/patients/12345678
 - Backend Health Check: https://electronic-medical-record-backend.onrender.com/api/patients/health
   ※ Render無料枠のため、初回アクセス時にスリープ復帰で30秒〜1分ほどかかる場合があります。
 
