@@ -5,6 +5,7 @@
 
 ## デモ・稼働確認
 - Frontend（Overview）: https://electronic-medical-record-frontend.vercel.app/patients/12345678
+  ※ 病床マップ／オーバービュー導線は調整中のため、サンプル患者IDの画面へ直接接続しています。
 - Backend Health Check: https://electronic-medical-record-backend.onrender.com/api/patients/health
   ※ Render無料枠のため、初回アクセス時にスリープ復帰で30秒〜1分ほどかかる場合があります。
 
