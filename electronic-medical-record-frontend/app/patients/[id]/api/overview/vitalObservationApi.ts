@@ -87,8 +87,11 @@ export async function saveDailyObservation(
 }
 
 // 3. 個別の記録を削除
-export async function deleteDailyObservation(recordId: string | number) {
-   const res = await fetch(`${API_BASE_URL}/api/observations/${recordId}`, {
+export async function deleteDailyObservation(
+  patientId: number,
+  recordId: string | number
+) {
+  const res = await fetch(`${API_BASE_URL}/api/patients/${patientId}/observations/${recordId}`, {
     method: 'DELETE',
   });
   if (!res.ok) throw new Error('個別記録の削除に失敗しました');

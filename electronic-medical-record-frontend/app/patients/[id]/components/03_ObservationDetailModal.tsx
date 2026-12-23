@@ -177,7 +177,7 @@ export default function ObservationDetailModal({
 
     if (confirm('選択した時間の記録を削除しますか？')) {
       try {
-        await deleteDailyObservation(selectedRowId);
+        await deleteDailyObservation(patientId, selectedRowId);
 
         // 削除後のデータを再取得
         const updatedData = await getDailyObservations(patientId, targetDate, itemCode);
