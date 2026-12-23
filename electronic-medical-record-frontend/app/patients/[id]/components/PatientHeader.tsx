@@ -26,9 +26,10 @@ export default function PatientHeader() {
       {/* 2段目：患者基本情報 */}
       <div style={{ padding: '10px 16px', display: 'flex', gap: '24px', fontSize: '0.9rem', color: '#555' }}>
         <span>患者ID: <strong>12345678</strong></span>
-        <span>氏名: <strong>山田 花子</strong> (ヤマダ ハナコ)</span>
-        <span>30歳 / 女性</span>
+        <span>氏名: <strong>山田 太郎</strong> (ヤマダ タロウ)</span>
+        <span>70歳 / 男性</span>
         <span>病棟: <strong>3病棟</strong></span>
+        <span>疾患: <strong>膀胱炎</strong></span>
       </div>
     </header>
   );
